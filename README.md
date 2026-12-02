@@ -94,8 +94,8 @@ PRCP-1004-Fifa20/
 ## 🚀 How to Run
 
 ```bash
-git clone https://github.com/<your-username>/PRCP-1004-Fifa20.git
-cd PRCP-1004-Fifa20
+git clone https://github.com/Keshav0911/FIFA-20-DATA-ANALYSIS-AND-PREDICTION.git
+cd FIFA-20-DATA-ANALYSIS-AND-PREDICTION
 pip install -r requirements.txt
 jupyter notebook PRCP-1004-Fifa20.ipynb      # Kernel → Restart & Run All (~1–2 min)
 ```
@@ -119,6 +119,6 @@ Python · pandas · NumPy · Matplotlib · Seaborn · SciPy · scikit-learn · j
 
 ## 👤 Author
 
-**Shubham Nale** — Computer Science Engineering, Arvind Gavali College of Engineering, Satara
+**Keshav Waghmode** — Computer Science Engineering, Arvind Gavali College of Engineering, Satara
 
 Dataset: FIFA 20 Complete Player Dataset (EA Sports Career Mode data, originally published on Kaggle by Stefano Leone).
