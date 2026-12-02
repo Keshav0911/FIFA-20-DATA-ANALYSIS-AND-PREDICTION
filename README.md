@@ -119,6 +119,6 @@ Python · pandas · NumPy · Matplotlib · Seaborn · SciPy · scikit-learn · j
 
 ## 👤 Author
 
-**Keshav Waghmode** — Computer Science Engineering, Arvind Gavali College of Engineering, Satara
+**Keshav Waghmode** — Computer Science Engineering, Sandip University, Nashik
 
 Dataset: FIFA 20 Complete Player Dataset (EA Sports Career Mode data, originally published on Kaggle by Stefano Leone).
